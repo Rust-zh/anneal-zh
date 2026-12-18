@@ -2999,6 +2999,9 @@ private def decodeDisclosedGapTag (env : Environment) (e : Expr) :
   | some `Trusted.Framework.DisclosedGap.callerRawPtrAliasing, 1 =>
     let msg ← reqSpecString env "DisclosedGap" args[0]!
     return s!"callerRawPtrAliasing({msg})"
+  | some `Trusted.Framework.DisclosedGap.callerNestedRefAliasing, 1 =>
+    let msg ← reqSpecString env "DisclosedGap" args[0]!
+    return s!"callerNestedRefAliasing({msg})"
   | some `Trusted.Framework.DisclosedGap.callerMemoryThreadIsolation, 1 =>
     let msg ← reqSpecString env "DisclosedGap" args[0]!
     return s!"callerMemoryThreadIsolation({msg})"
